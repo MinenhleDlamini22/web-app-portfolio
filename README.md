@@ -17,7 +17,7 @@ These apps showcase my creativity and coding journey.
 - [Zoo Website](https://minenhledlamini22.github.io/web-app-portfolio/ZooWebsite/)  
   An educational site that brings animals to life through fun, interactive design.
 
-- [Avengers Gallery](https://minenhledlamini22.github.io/web-app-portfolio/KidsGame/)  
+- [Avengers Gallery](https://minenhledlamini22.github.io/web-app-portfolio/AvengersGallery/)  
   A dynamic gallery showcasing Avengers characters with engaging visuals and interactivity.
 
 ## 🛠️ Tech Stack
