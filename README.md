@@ -20,6 +20,9 @@ These apps showcase my creativity and coding journey.
 - [Avengers Gallery](https://minenhledlamini22.github.io/web-app-portfolio/AvengersGallery/)  
   A dynamic gallery showcasing Avengers characters with engaging visuals and interactivity.
 
+- [Dropzone — WOW Map Hub](https://minenhledlamini22.github.io/dropzone-wow-map-hub/)  
+  A community-built PUBG MOBILE World of Wonder practice map discovery prototype.
+
 ## 🛠️ Tech Stack
 - HTML  
 - CSS  
